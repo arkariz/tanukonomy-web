@@ -123,6 +123,10 @@ Diperbarui 15 Oktober 2026.
       notifikasi, serta ekspor dan cadangan (T-26.27 di repo aplikasi).
       `LEGAL_EFFECTIVE_DATE` 2026-11-09. Artikel menaut ke halaman pasang. P-6
       (iOS dan "gratis selama uji coba") selesai lewat teks baru.
+- [x] **W-17** *(21 Des 2026)* Persiapan statistik lalu lintas Cloudflare
+      (ADR-003): kebijakan privasi §8 (id, en) menyebut GitHub Pages dan
+      Cloudflare sebagai pemroses permintaan, `LEGAL_EFFECTIVE_DATE`
+      2026-12-21, aturan `CLAUDE.md` dan README. Langkah dashboard: P-13.
 - [x] **W-16** *(9 Nov 2026)* Optimisasi SEO dan konversi install (rencana di
       `docs/seo/SEO_ASO_PLAN.md`): judul dan deskripsi beranda berkata kunci,
       judul artikel tidak lagi terpotong, JSON-LD `MobileApplication` memuat
@@ -166,6 +170,13 @@ Diperbarui 15 Oktober 2026.
       alamat ikut tampil publik di Google Play; (e) email kontak harus benar-
       benar menerima email (P-2 belum selesai). Syarat belum ditinjau secara
       hukum; bukan nasihat hukum.
+- [ ] **P-13** *(21 Des 2026, ADR-003)* Nyalakan statistik lalu lintas
+      Cloudflare di dashboard (hanya setelah PR ADR-003 ter-merge dan
+      ter-deploy, supaya kebijakan privasi sudah memuat Cloudflare): record A
+      `tanukonomy.app` (dan `www` bila ada) jadi Proxied, SSL/TLS = Full; pastikan
+      mati: Web Analytics, Email Address Obfuscation, Rocket Loader, Bot
+      Fight Mode. Lalu jalankan tiga perintah pemeriksaan di ADR-003 dan
+      baca angka di Analytics & Logs → Traffic.
 - [ ] **P-12** Tinjau sisa teks pemasaran dan klaim terhadap 1.0.0 (sebagian
       besar selesai di W-15): (a) ringkasan Plus di beranda (daftar Gratis dan
       Plus) harus dicocokkan pemilik dengan gerbang fitur yang berlaku saat
