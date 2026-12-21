@@ -1,0 +1,20 @@
+name: Cek situs
+
+# Pemantau uptime ringan. Kalau salah satu pengecekan gagal, job gagal dan
+# GitHub mengirim email pemberitahuan. Tidak menyentuh situs dan tidak
+# memasang apa pun di halaman (kebijakan privasi menjanjikan tanpa analitik).
+on:
+  schedule:
+    - cron: '7,37 * * * *' # tiap 30 menit
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/cek-situs.sh
