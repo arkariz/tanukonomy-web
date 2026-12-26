@@ -30,7 +30,7 @@ export const playUrl = (lang: 'id' | 'en', campaign = 'site') =>
   `${PLAY_STORE_URL}&hl=${lang}&referrer=${encodeURIComponent(`utm_source=tanukonomy.app&utm_medium=website&utm_campaign=${campaign}`)}`;
 
 /** Tanggal berlaku dokumen hukum (YYYY-MM-DD). */
-export const LEGAL_EFFECTIVE_DATE = '2026-11-09';
+export const LEGAL_EFFECTIVE_DATE = '2026-12-21';
 
 /** Tanggal berlaku Syarat dan Ketentuan (terakhir isinya diubah). */
 export const TERMS_EFFECTIVE_DATE = '2026-11-06';

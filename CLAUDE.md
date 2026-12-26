@@ -29,8 +29,11 @@ yang menunggu pemilik), `docs/adr/` (keputusan).
   aplikasi (`src/assets/shots/`, lihat `tools/screenshots/README.md`).
   Jangan diganti mockup. Teks alternatifnya wajib menyebut judul di
   dalam gambar.
-- **Tanpa JavaScript klien, cookie, atau analitik** kecuali lewat ADR
-  baru — kebijakan privasi menjanjikan itu.
+- **Tanpa JavaScript klien, cookie, atau analitik di peramban** kecuali
+  lewat ADR baru — kebijakan privasi menjanjikan itu. Satu-satunya
+  pengecualian: statistik lalu lintas sisi server dari proksi Cloudflare
+  (ADR-003). Di zona Cloudflare, Web Analytics (beacon JS), Email Address
+  Obfuscation, Rocket Loader, dan Bot Fight Mode harus tetap mati.
 - Ubah dokumen hukum → perbarui `LEGAL_EFFECTIVE_DATE` di `src/config.ts`.
 - **Satu branch utama: `main`**, satu-satunya yang men-deploy ke GitHub
   Pages. Kerja di branch pendek lalu PR ke `main`; hapus branch setelah

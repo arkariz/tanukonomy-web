@@ -5,7 +5,8 @@ pemasangan dari Google Play untuk **Tanukonomy** (aplikasi Flutter di
 repo `arkariz/Saldough`).
 
 Situs statis Astro, dua bahasa (Indonesia di `/`, Inggris di `/en/`),
-tanpa JavaScript di sisi klien, tanpa cookie, tanpa analitik.
+tanpa JavaScript di sisi klien, tanpa cookie, tanpa analitik di peramban
+(statistik lalu lintas hanya dari proksi Cloudflare, lihat ADR-003).
 
 ## Menjalankan
 
@@ -73,6 +74,11 @@ Sementara di **GitHub Pages**, disajikan di `tanukonomy.app` lewat
 men-deploy. Syarat sekali atur di GitHub: Settings → Pages → Source:
 **GitHub Actions**, dan repo publik (Pages untuk repo privat butuh GitHub
 Pro).
+
+DNS dan proksi ada di **Cloudflare** (record A ke GitHub Pages, mode
+Proxied, SSL/TLS **Full**). Statistik lalu lintas: dashboard Cloudflare →
+Analytics & Logs → Traffic. Setelan wajib mati dan cara memeriksanya ada di
+[ADR-003](docs/adr/0003-statistik-lalu-lintas-lewat-proksi-cloudflare.md).
 
 ## Branch
 
